@@ -1,5 +1,15 @@
 [
   {
+    "slug": "gen2-bitcoin-escrow-dispute-design",
+    "title": "Can the person who decides a dispute move the bitcoin? How Sails designed Gen-2 escrow",
+    "description": "How Gen-2 separates adjudication from execution, the trade-offs of that choice, and what local tests have shown.",
+    "tags": [
+      "protocol",
+      "architecture"
+    ],
+    "path": "/articles/gen2-bitcoin-escrow-dispute-design/"
+  },
+  {
     "slug": "season-2-01-why-sails-arrives-now",
     "title": "Why Sails Protocol Arrives at the Right Moment",
     "description": "A market can become more regulated and less accessible at the same time.",

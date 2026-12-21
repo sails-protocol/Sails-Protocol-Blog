@@ -250,5 +250,13 @@
   },
   "article.what-is-sails-protocol.description": {
     "message": "Uma introdução conceitual ao Sails Protocol e ao seu lugar no ecossistema P2P aberto."
+  },
+  "article.gen2-bitcoin-escrow-dispute-design.title": {
+    "message": "Quem decide uma disputa pode mover o bitcoin? Como o Sails desenhou o escrow Gen-2",
+    "description": "Gen-2 escrow article title"
+  },
+  "article.gen2-bitcoin-escrow-dispute-design.description": {
+    "message": "Como o Gen-2 separa decisão e execução, o custo dessa escolha e o que os ensaios locais já mostraram.",
+    "description": "Gen-2 escrow article description"
   }
 }
