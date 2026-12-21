@@ -55,7 +55,7 @@ Separar decisão de execução reduz o poder de uma chave, mas não torna o julg
 
 ## O que já vimos e o que falta medir
 
-Em regtest, uma rede de testes sem valor real, uma mesma candidata local retomou a negociação após fechar o navegador e após reiniciar o nó. A liberação cooperativa chegou a três confirmações, e a interface exibiu a decisão do árbitro no cenário de disputa. Um teste separado interrompeu o nó durante o reembolso e conferiu que, ao reiniciar, a capacidade da oferta voltou uma única vez. Exibir a decisão não equivale a provar a execução da disputa com os operadores na versão final.
+Os relatos internos da candidata em regtest descrevem a retomada após fechar o navegador e reiniciar o nó, uma liberação cooperativa com três confirmações e a exibição da decisão de disputa. Um teste separado de reembolso interrompido registra que a capacidade da oferta voltou uma única vez. São observações preliminares de engenharia numa rede de testes sem valor real; as evidências dessa candidata não estão vinculadas publicamente aqui. Não são verificação independente, e exibir uma decisão não prova a execução da disputa com os operadores na versão final.
 
 O próximo passo é medir **quantas ações e quanto tempo o caminho normal exige** e **quanto tempo a execução de uma disputa leva, com um operador indisponível e sem ajuda da parte perdedora**, usando operadores com falhas realmente separadas. Convém medir a espera operacional à parte das confirmações do Bitcoin. O Gen-2 ainda não está disponível em produção.
 
