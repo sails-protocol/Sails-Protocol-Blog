@@ -53,7 +53,7 @@ That is our trade-off between self-custody, recourse and simplicity. Keep the or
 
 ## Evidence and next tests
 
-On regtest, a local Bitcoin network with no real funds, one candidate resumed a trade after the browser closed and after the node restarted. A cooperative release reached three confirmations, and the interface displayed the arbitrator's ruling in the dispute scenario. A separate refund test stopped the node mid-process and confirmed that offer capacity was restored exactly once after restart. Displaying a ruling does not demonstrate dispute execution with operators running the final code.
+Internal regtest reports for a local candidate describe resuming a trade after a browser closure and a node restart, a cooperative release reaching three confirmations, and the interface displaying a dispute ruling. A separate interrupted-refund test reports one restoration of offer capacity after restart. These are preliminary engineering observations from a test network with no real funds; the candidate evidence is not linked publicly here. They are not independent verification, and displaying a ruling does not prove dispute execution with operators running the final code.
 
 Next we want to measure **steps and time for a normal release** and **time to execute a dispute with one operator unavailable and no help from the losing party**, using operators with genuinely separate failure domains. Separate the wait for operators from the wait for Bitcoin confirmations. Gen-2 is not available in production.
 
