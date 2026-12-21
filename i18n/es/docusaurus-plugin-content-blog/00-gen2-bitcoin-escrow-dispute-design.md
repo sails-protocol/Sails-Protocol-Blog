@@ -53,7 +53,7 @@ Así abordamos el equilibrio entre autocustodia, una vía para resolver disputas
 
 ## Qué vimos y qué queda por medir
 
-En regtest, una red local de pruebas sin fondos reales, una misma versión candidata retomó la operación tras cerrar el navegador y tras reiniciar el nodo. La liberación cooperativa alcanzó tres confirmaciones y, en la disputa, la interfaz mostró la decisión arbitral. Una prueba aparte interrumpió el nodo durante el reembolso y comprobó que la capacidad de la oferta se restableció una sola vez al reiniciar. Mostrar la decisión no demuestra la ejecución de la disputa con los operadores en la versión final.
+Los informes internos de una versión candidata en regtest describen la reanudación tras cerrar el navegador y reiniciar el nodo, una liberación cooperativa con tres confirmaciones y la visualización de la decisión arbitral. Una prueba separada de reembolso interrumpido registró que la capacidad de la oferta se restableció una sola vez. Son observaciones preliminares de ingeniería en una red de prueba sin fondos reales; la evidencia de esa versión no está enlazada públicamente aquí. No constituyen una verificación independiente, y mostrar una decisión no demuestra la ejecución de la disputa con los operadores en la versión final.
 
 Queremos medir **los pasos y el tiempo de una liberación normal** y **el tiempo de ejecución de una disputa cuando un operador no está disponible y la parte perdedora no coopera**, con operadores que no compartan los mismos puntos de fallo. Conviene separar la espera operativa de las confirmaciones de Bitcoin. Gen-2 aún no está disponible en producción.
 
