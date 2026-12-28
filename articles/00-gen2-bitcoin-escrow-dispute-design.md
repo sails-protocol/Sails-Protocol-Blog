@@ -53,7 +53,7 @@ That is our trade-off between self-custody, recourse and simplicity. Keep the or
 
 ## Evidence and next tests
 
-Internal regtest reports for a local candidate describe resuming a trade after a browser closure and a node restart, a cooperative release reaching three confirmations, and the interface displaying a dispute ruling. A separate interrupted-refund test reports one restoration of offer capacity after restart. These are preliminary engineering observations from a test network with no real funds; the candidate evidence is not linked publicly here. They are not independent verification, and displaying a ruling does not prove dispute execution with operators running the final code.
+The [public regtest suite at the integrated revision](https://github.com/sails-protocol/Sails-Protocol/blob/405add2856dae8a9f2e0dd0cb9f7f0e65e266779/tests/regtest/gen2.regtest.ts) contains reproducible scenarios for cooperative release (G2-C), execution of an arbitrator's decision (G2-D), reorganization and restart (G2-F), and recovery without the Sails node (G2-REC). These are test cases, not a claim that we reran them for this article or proof of a completed Market or independent-wallet journey. The repository uses a test network and test keys, not real funds; local interface observations still await independently reproducible evidence.
 
 Next we want to measure **steps and time for a normal release** and **time to execute a dispute with one operator unavailable and no help from the losing party**, using operators with genuinely separate failure domains. Separate the wait for operators from the wait for Bitcoin confirmations. Gen-2 is not available in production.
 

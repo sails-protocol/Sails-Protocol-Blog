@@ -55,7 +55,7 @@ Separar decisão de execução reduz o poder de uma chave, mas não torna o julg
 
 ## O que já vimos e o que falta medir
 
-Os relatos internos da candidata em regtest descrevem a retomada após fechar o navegador e reiniciar o nó, uma liberação cooperativa com três confirmações e a exibição da decisão de disputa. Um teste separado de reembolso interrompido registra que a capacidade da oferta voltou uma única vez. São observações preliminares de engenharia numa rede de testes sem valor real; as evidências dessa candidata não estão vinculadas publicamente aqui. Não são verificação independente, e exibir uma decisão não prova a execução da disputa com os operadores na versão final.
+A [suíte pública de regtest na revisão integrada](https://github.com/sails-protocol/Sails-Protocol/blob/405add2856dae8a9f2e0dd0cb9f7f0e65e266779/tests/regtest/gen2.regtest.ts) contém cenários reproduzíveis de liberação cooperativa (G2-C), execução de uma decisão arbitral (G2-D), reorganização da cadeia e reinício (G2-F), e recuperação sem o nó Sails (G2-REC). São casos de teste, não uma afirmação de que os executamos novamente para este artigo nem prova da jornada completa no Market ou em carteira independente. O ambiente usa rede e chaves de teste, sem fundos reais; as observações locais da interface ainda exigem evidência reproduzível e independente.
 
 O próximo passo é medir **quantas ações e quanto tempo o caminho normal exige** e **quanto tempo a execução de uma disputa leva, com um operador indisponível e sem ajuda da parte perdedora**, usando operadores com falhas realmente separadas. Convém medir a espera operacional à parte das confirmações do Bitcoin. O Gen-2 ainda não está disponível em produção.
 
