@@ -24,7 +24,7 @@ flowchart TD
   B -->|Disputa| D["El árbitro decide; la parte favorecida y dos operadores firman"]
 ```
 
-**En palabras:** si ambas partes cooperan, firman juntas. En caso de disputa, una persona arbitra el caso. La parte favorecida y al menos dos de los tres operadores designados firman la transacción. Los operadores verifican la decisión registrada y el destino autorizado; no vuelven a juzgar el caso. La parte perdedora no tiene que cooperar.
+**En palabras:** si ambas partes cooperan, firman juntas. En caso de disputa, una persona arbitra el caso. La parte favorecida y al menos dos de los tres operadores designados firman la transacción. El nodo comprueba la decisión registrada y el destino autorizado antes de finalizar la transacción. Verificarlos en la propia herramienta de firma de los operadores sigue siendo un requisito del diseño, no una protección ya entregada. Los operadores no vuelven a juzgar el caso. La parte perdedora no tiene que cooperar.
 
 ## Una ventaja medible
 
@@ -43,7 +43,7 @@ flowchart LR
 
 **En palabras:** Gen-2 está diseñado para tolerar que un operador no esté disponible en la vía de disputa, pero no dos. Es una propiedad del umbral de firmas, no una medida de seguridad general ni de tiempos de atención.
 
-[Peach](https://peachbitcoin.com/terms-and-conditions/) es otro precedente cercano: documenta vías de disputa que la plataforma puede desbloquear para la parte favorecida. [Bisq 1](https://bisq.wiki/Dispute_Resolution_in_Bisq_1/) usa un depósito bajo el control de los dos traders y otro procedimiento para el arbitraje. [RoboSats](https://learn.robosats.org/docs/escrow/) usa facturas en espera de Lightning; [P2P.me](https://www.p2p.me/tnc) liquida USDC mediante contratos en Base. Son respuestas distintas, no una clasificación general.
+[Peach](https://peachbitcoin.com/terms-and-conditions/) es otro precedente cercano: documenta vías de disputa que la plataforma puede desbloquear para la parte favorecida. [Bisq 1](https://bisq.wiki/dispute-resolution-in-bisq-1/) usa un depósito bajo el control de los dos traders y otro procedimiento para el arbitraje. [RoboSats](https://learn.robosats.org/docs/escrow/) usa facturas en espera de Lightning; [P2P.me](https://www.p2p.me/tnc) liquida USDC mediante contratos en Base. Son respuestas distintas, no una clasificación general.
 
 ## El costo de esta decisión
 

@@ -24,7 +24,7 @@ flowchart TD
   B -->|Dispute| D["Arbitrator decides; favored party and two operators sign"]
 ```
 
-**In words:** buyer and seller sign the cooperative release. In a dispute, one arbitrator decides the case. The favored party and at least two of the three designated operators sign the transaction. The operators check the recorded decision and authorized destination; they do not judge the case again. The losing party does not have to cooperate.
+**In words:** buyer and seller sign the cooperative release. In a dispute, one arbitrator decides the case. The favored party and at least two of the three designated operators sign the transaction. The node checks the recorded decision and authorized destination before finalizing the spend. Checking these in the operators’ own signing tool is a design requirement, not a delivered safeguard. The operators do not judge the case again. The losing party does not have to cooperate.
 
 ## An advantage we can measure
 
@@ -43,7 +43,7 @@ flowchart LR
 
 **In words:** Gen-2 is designed to tolerate one unavailable operator in the dispute path, not two. That is a statement about the signing threshold, not overall safety or support response times.
 
-[Peach](https://peachbitcoin.com/terms-and-conditions/) is another close precedent: it documents dispute paths the platform can unlock for the favored party. [Bisq 1](https://bisq.wiki/Dispute_Resolution_in_Bisq_1/) uses escrow controlled by the two traders and a different arbitration procedure. [RoboSats](https://learn.robosats.org/docs/escrow/) uses Lightning hold invoices; [P2P.me](https://www.p2p.me/tnc) settles USDC through contracts on Base. These are different answers to the same question, not an overall ranking.
+[Peach](https://peachbitcoin.com/terms-and-conditions/) is another close precedent: it documents dispute paths the platform can unlock for the favored party. [Bisq 1](https://bisq.wiki/dispute-resolution-in-bisq-1/) uses escrow controlled by the two traders and a different arbitration procedure. [RoboSats](https://learn.robosats.org/docs/escrow/) uses Lightning hold invoices; [P2P.me](https://www.p2p.me/tnc) settles USDC through contracts on Base. These are different answers to the same question, not an overall ranking.
 
 ## What we give up
 

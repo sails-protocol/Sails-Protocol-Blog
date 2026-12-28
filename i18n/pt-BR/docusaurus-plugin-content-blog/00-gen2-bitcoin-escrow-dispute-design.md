@@ -26,7 +26,7 @@ flowchart TD
   B -->|Há disputa| D["Árbitro decide; parte favorecida + 2 de 3 operadores assinam"]
 ```
 
-**Em palavras:** quando os dois concordam, eles assinam. Se uma disputa precisar ser executada, o árbitro decide o mérito. A parte favorecida e pelo menos dois dos três operadores designados assinam a saída. Os operadores verificam a decisão registrada e o destino autorizado; não reabrem o julgamento. A parte que perdeu não precisa cooperar.
+**Em palavras:** quando os dois concordam, eles assinam. Se uma disputa precisar ser executada, o árbitro decide o mérito. A parte favorecida e pelo menos dois dos três operadores designados assinam a saída. O nó verifica a decisão registrada e o destino autorizado antes de finalizar a transação. A conferência desses dados na própria ferramenta de assinatura dos operadores é uma exigência do desenho, ainda não entregue. Os operadores não reabrem o julgamento. A parte que perdeu não precisa cooperar.
 
 ## A vantagem que dá para medir
 
@@ -45,7 +45,7 @@ flowchart LR
 
 **Em palavras:** no caminho de disputa, o Gen-2 foi desenhado para tolerar um operador indisponível, não dois. Isso mede o limiar, não o tempo de atendimento nem a segurança de cada implantação.
 
-O [Peach](https://peachbitcoin.com/terms-and-conditions/) é um precedente próximo por ter caminhos de disputa que a plataforma pode desbloquear para a parte favorecida. O [Bisq 1](https://bisq.wiki/Dispute_Resolution_in_Bisq_1/) usa um escrow controlado pelos dois traders e outro procedimento para arbitragem. O [RoboSats](https://learn.robosats.org/docs/escrow/) usa faturas em espera no Lightning, e o [P2P.me](https://www.p2p.me/tnc) liquida USDC por contratos na Base. São respostas diferentes ao mesmo problema, em redes e modelos de operação distintos. A comparação não é um ranking geral.
+O [Peach](https://peachbitcoin.com/terms-and-conditions/) é um precedente próximo por ter caminhos de disputa que a plataforma pode desbloquear para a parte favorecida. O [Bisq 1](https://bisq.wiki/dispute-resolution-in-bisq-1/) usa um escrow controlado pelos dois traders e outro procedimento para arbitragem. O [RoboSats](https://learn.robosats.org/docs/escrow/) usa faturas em espera no Lightning, e o [P2P.me](https://www.p2p.me/tnc) liquida USDC por contratos na Base. São respostas diferentes ao mesmo problema, em redes e modelos de operação distintos. A comparação não é um ranking geral.
 
 ## O preço dessa escolha
 
