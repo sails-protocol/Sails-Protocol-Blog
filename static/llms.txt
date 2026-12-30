@@ -4,6 +4,7 @@
 
 - [Articles](https://sails-protocol-blog.netlify.app/articles/): Technical and editorial writing
 - [Introduction](https://sails-protocol-blog.netlify.app/articles/what-is-sails-protocol/): Conceptual introduction
+- [Can the person who decides a dispute move the bitcoin? How Sails designed Gen-2 escrow](https://sails-protocol-blog.netlify.app/articles/gen2-bitcoin-escrow-dispute-design/): How Gen-2 separates adjudication from execution, the trade-offs of that choice, and what local tests have shown. ([PT-BR](https://sails-protocol-blog.netlify.app/pt-BR/articles/gen2-bitcoin-escrow-dispute-design/), [ES](https://sails-protocol-blog.netlify.app/es/articles/gen2-bitcoin-escrow-dispute-design/))
 - [Why Sails Protocol Arrives at the Right Moment](https://sails-protocol-blog.netlify.app/articles/season-2-01-why-sails-arrives-now/): A market can become more regulated and less accessible at the same time. (also in /pt-BR/ and /es/)
 - [Software Is Not Custody](https://sails-protocol-blog.netlify.app/articles/season-2-02-software-is-not-custody/): FinCEN stated in FIN-2014-R002 that producing and distributing software, without more, does not itself constitute money transmission. (also in /pt-BR/ and /es/)
 - [The Tornado Cash Turning Point](https://sails-protocol-blog.netlify.app/articles/season-2-03-tornado-cash-turning-point/): The Tornado Cash litigation changed an important part of the discussion about immutable smart contracts. (also in /pt-BR/ and /es/)
